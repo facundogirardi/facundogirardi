@@ -21,8 +21,8 @@
 ### 👨‍💻 Sobre mí
 
 - 🏦 **Tech Lead en Banco de la Nación Argentina.** Antes trabajé en Prisma Medios de Pago y Groupe PSA: equipos, operación 24x7 y sistemas de misión crítica.
-- 🐹 **Go** para servicios backend, APIs REST y procesos batch de alto volumen; **Python** para automatización, APIs con FastAPI y tooling de IA.
-- ☁️ **Cloud:** contenedores, Kubernetes, Cloud Run, Cloud SQL, CI/CD y despliegues sin claves con Workload Identity Federation.
+- 🐹 **Go** para servicios backend, APIs REST y procesos batch de alto volumen; **Python** para automatización, APIs con FastAPI y tooling de IA; **Rust** para herramientas de alto rendimiento.
+- ☁️ **Cloud (GCP):** Cloud Run, Eventarc, BigQuery, Cloud Storage, Cloud SQL, Kubernetes e infraestructura como código con **Terraform**; CI/CD con despliegues sin claves (Workload Identity Federation).
 - 🤖 **IA aplicada:** LLMs (Claude), agentes y servidores **MCP** para acelerar la modernización de código legacy (Natural/ADABAS, COBOL, JCL).
 - 🎓 Licenciado en Gestión de Tecnología de la Información (UADE) · Machine Learning (Stanford) · Scrum Master & Product Owner.
 
@@ -30,24 +30,38 @@
 
 ### 🚀 Proyectos destacados
 
+**🤖 Inteligencia Artificial**
+
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker · GCP |
-| [**mainframe-mcp**](https://github.com/facundogirardi/mainframe-mcp) | Servidor MCP que les da a los agentes de IA herramientas para analizar JCL: estructura, linaje de datasets, lint y documentación. | Python · MCP · IA |
-| [**go-para-natural**](https://github.com/facundogirardi/go-para-natural) | Curso de Go para programadores Natural/ADABAS: +150 ejercicios con tests y 6 exámenes. | Go · Testing |
-| [**fullstack-app**](https://github.com/facundogirardi/fullstack-app) | App Go + React/TypeScript + PostgreSQL con Docker Compose y despliegue en Cloud Run, Cloud SQL y Firebase Hosting. | Go · GCP · Docker |
+| [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker |
+| [**mainframe-mcp**](https://github.com/facundogirardi/mainframe-mcp) | Servidor MCP que les da a los agentes de IA herramientas para analizar JCL: estructura, linaje de datasets, lint y documentación. | Python · MCP |
+
+**☁️ Cloud (GCP)**
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**gcp-mainframe-ingest**](https://github.com/facundogirardi/gcp-mainframe-ingest) | Pipeline serverless orientado a eventos: Cloud Storage → Eventarc → Cloud Run → BigQuery, con inserts idempotentes. Infra completa en Terraform con mínimo privilegio y Workload Identity Federation. | Go · Terraform · BigQuery |
+| [**fullstack-app**](https://github.com/facundogirardi/fullstack-app) | App Go + React/TypeScript + PostgreSQL con despliegue en Cloud Run, Cloud SQL y Firebase Hosting. | Go · GCP · Docker |
 | [**AH**](https://github.com/facundogirardi/AH) | API FastAPI con MongoDB Replica Set en Kubernetes: alta disponibilidad, health probes y reintentos con backoff. | Python · Kubernetes |
-| [**listado-go**](https://github.com/facundogirardi/listado-go) | Proceso batch estilo COBOL/Natural migrado a Go: ancho fijo, validaciones, corte de control y tests. | Go · Batch |
+
+**🛠️ Herramientas y datos**
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**go-scraper**](https://github.com/facundogirardi/go-scraper) | Crawler concurrente configurable por YAML: rate limit por host, robots.txt, reintentos con backoff, salida JSONL/CSV. | Go · Web scraping |
+| [**mfconv**](https://github.com/facundogirardi/mfconv) | Convierte archivos binarios de mainframe (EBCDIC, COMP-3, zoned, RDW) a CSV/JSONL. Cero dependencias. | Rust · CLI |
+| [**go-para-natural**](https://github.com/facundogirardi/go-para-natural) | Curso de Go para programadores Natural/ADABAS: +150 ejercicios con tests y 6 exámenes. | Go · Testing |
 
 ---
 
 ### 🛠️ Stack
 
 **Lenguajes**  
-<img src="https://skillicons.dev/icons?i=go,py,java,ts,bash" alt="Lenguajes" />
+<img src="https://skillicons.dev/icons?i=go,py,rust,java,ts,bash" alt="Lenguajes" />
 
 **Cloud, contenedores y DevOps**  
-<img src="https://skillicons.dev/icons?i=gcp,aws,docker,kubernetes,githubactions,linux" alt="Cloud y DevOps" />
+<img src="https://skillicons.dev/icons?i=gcp,aws,terraform,docker,kubernetes,githubactions,linux" alt="Cloud y DevOps" />
 
 **Inteligencia Artificial**  
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
