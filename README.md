@@ -1,8 +1,9 @@
 <div align="center">
-  <h1>Hola, soy Facundo Martín Girardi 👋</h1>
+  <h1>Facundo Martín Girardi</h1>
   <p>
-    <strong>Tech Lead · +13 años en Sistemas Financieros Críticos</strong><br/>
-    Cloud Architecture (GCP & AWS) · Modernización Mainframe · IA aplicada a Legacy
+    <strong>Tech Lead · Backend en Go & Python · Cloud (GCP / AWS) · IA aplicada</strong><br/>
+    +13 años construyendo y operando sistemas financieros críticos.<br/>
+    Hoy me enfoco en llevar plataformas mainframe a la nube con Go, Python e Inteligencia Artificial.
   </p>
 
   <p>
@@ -19,61 +20,58 @@
 
 ### 👨‍💻 Sobre mí
 
-- 🎓 **Licenciado en Gestión de Tecnología de la Información (UADE)**, Scrum Master & Product Owner registrado, con formación en Machine Learning (Stanford).
-- 🏦 Más de **13 años de experiencia** liderando equipos y operando sistemas críticos en banca y medios de pago (Banco de la Nación Argentina, Prisma Medios de Pago, Groupe PSA).
-- ⚡ Enfocado en **confiabilidad operativa, escalabilidad y modernización de plataformas Mainframe** (COBOL/CICS/Adabas) hacia arquitecturas Cloud y distribuidas.
-- 🤖 Impulsando iniciativas de **conectividad Mainframe con Inteligencia Artificial**, agentes autónomos de codificación legacy e integración continua autónoma.
-- 🖥️ Amplio dominio en administración, seguridad y redes en entornos **Linux** y **Windows / Windows Server**.
-- 📫 Contacto: **[facundogirardi@gmail.com](mailto:facundogirardi@gmail.com)**
+- 🏦 **Tech Lead en Banco de la Nación Argentina.** Antes trabajé en Prisma Medios de Pago y Groupe PSA: equipos, operación 24x7 y sistemas de misión crítica.
+- 🐹 **Go** para servicios backend, APIs REST y procesos batch de alto volumen; **Python** para automatización, APIs con FastAPI y tooling de IA.
+- ☁️ **Cloud:** contenedores, Kubernetes, Cloud Run, Cloud SQL, CI/CD y despliegues sin claves con Workload Identity Federation.
+- 🤖 **IA aplicada:** LLMs (Claude), agentes y servidores **MCP** para acelerar la modernización de código legacy (Natural/ADABAS, COBOL, JCL).
+- 🎓 Licenciado en Gestión de Tecnología de la Información (UADE) · Machine Learning (Stanford) · Scrum Master & Product Owner.
 
 ---
 
-### 🛠️ Stack Tecnológico
+### 🚀 Proyectos destacados
 
-**Cloud, Infraestructura & DevOps**  
-<img src="https://skillicons.dev/icons?i=gcp,aws,docker,kubernetes,nginx,jenkins,firebase" alt="Cloud y DevOps" />
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker · GCP |
+| [**mainframe-mcp**](https://github.com/facundogirardi/mainframe-mcp) | Servidor MCP que les da a los agentes de IA herramientas para analizar JCL: estructura, linaje de datasets, lint y documentación. | Python · MCP · IA |
+| [**go-para-natural**](https://github.com/facundogirardi/go-para-natural) | Curso de Go para programadores Natural/ADABAS: +150 ejercicios con tests y 6 exámenes. | Go · Testing |
+| [**fullstack-app**](https://github.com/facundogirardi/fullstack-app) | App Go + React/TypeScript + PostgreSQL con Docker Compose y despliegue en Cloud Run, Cloud SQL y Firebase Hosting. | Go · GCP · Docker |
+| [**AH**](https://github.com/facundogirardi/AH) | API FastAPI con MongoDB Replica Set en Kubernetes: alta disponibilidad, health probes y reintentos con backoff. | Python · Kubernetes |
+| [**listado-go**](https://github.com/facundogirardi/listado-go) | Proceso batch estilo COBOL/Natural migrado a Go: ancho fijo, validaciones, corte de control y tests. | Go · Batch |
 
-**Backend & Lenguajes**  
-<img src="https://skillicons.dev/icons?i=go,py,java,cs,kotlin,nodejs,nestjs,express,perl" alt="Backend y Lenguajes" />
+---
 
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=ts,js,react,html,css,materialui" alt="Frontend" />
+### 🛠️ Stack
 
-**Bases de Datos (On-Premise & Cloud)**  
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,dynamodb" alt="Bases de Datos" />  
-<br/>
-![AWS RDS](https://img.shields.io/badge/AWS_RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
-![Amazon DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![Google Cloud SQL](https://img.shields.io/badge/Cloud_SQL-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Cloud Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Google BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+**Lenguajes**  
+<img src="https://skillicons.dev/icons?i=go,py,java,ts,bash" alt="Lenguajes" />
 
-**Mainframe & Enterprise Legacy**  
-![COBOL](https://img.shields.io/badge/COBOL_(Batch%2FCICS)-005CA5?style=for-the-badge&logo=ibm&logoColor=white)
-![Natural](https://img.shields.io/badge/NATURAL_PL-1F2937?style=for-the-badge)
-![Adabas](https://img.shields.io/badge/Adabas-1F2937?style=for-the-badge)
+**Cloud, contenedores y DevOps**  
+<img src="https://skillicons.dev/icons?i=gcp,aws,docker,kubernetes,githubactions,linux" alt="Cloud y DevOps" />
+
+**Inteligencia Artificial**  
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-6B4FBB?style=for-the-badge)
+![LLM Agents](https://img.shields.io/badge/Agentes_LLM-111827?style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Backend y datos**  
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mongodb,redis" alt="Backend y datos" />  
+![Cloud SQL](https://img.shields.io/badge/Cloud_SQL-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+
+**Mainframe (el punto de partida de las migraciones)**  
+![COBOL](https://img.shields.io/badge/COBOL-005CA5?style=for-the-badge&logo=ibm&logoColor=white)
+![Natural](https://img.shields.io/badge/Natural_%2F_Adabas-1F2937?style=for-the-badge)
+![JCL](https://img.shields.io/badge/JCL_%2F_z%2FOS-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
 ![DB2](https://img.shields.io/badge/DB2_%2F_VSAM-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
-![REXX](https://img.shields.io/badge/REXX-374151?style=for-the-badge)
-
-**Sistemas Operativos**  
-![Linux](https://img.shields.io/badge/Linux_(Admin_%26_Seguridad)-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows_%2F_Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-**Herramientas**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
 ---
 
-### 📊 Actividad en GitHub
+### 📊 Actividad
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=facundogirardi&show_icons=true&count_private=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=facundogirardi&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=facundogirardi&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=8b949e&currStreakNum=8b949e&dates=8b949e&sideLabels=8b949e" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=facundogirardi&show_icons=true&count_private=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=facundogirardi&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=8b949e&currStreakNum=8b949e&dates=8b949e&sideLabels=8b949e" alt="GitHub Streak" />
 </div>
