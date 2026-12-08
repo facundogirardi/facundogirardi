@@ -26,6 +26,7 @@
 - 🏦 **Tech Lead en Banco de la Nación Argentina.** Antes trabajé en Prisma Medios de Pago y Groupe PSA: equipos, operación 24x7 y sistemas de misión crítica.
 - 🐹 **Go** para servicios backend, APIs REST y procesos batch de alto volumen; **Python** para automatización, APIs con FastAPI y tooling de IA; **Rust** para herramientas de alto rendimiento.
 - ☁️ **Cloud (GCP):** Cloud Run, Eventarc, BigQuery, Cloud Storage, Cloud SQL, Kubernetes e infraestructura como código con **Terraform**; CI/CD con despliegues sin claves (Workload Identity Federation).
+- 🔄 **Modernización de sistemas:** migraciones incrementales (Strangler Fig, shadow traffic, canary) de batch y online mainframe a servicios Go en la nube, sin big bang y con datos comparados en producción.
 - 🤖 **IA aplicada:** LLMs (Claude), agentes y servidores **MCP** para acelerar la modernización de código legacy (Natural/ADABAS, COBOL, JCL).
 - 🎓 Licenciado en Gestión de Tecnología de la Información (UADE) · Machine Learning (Stanford) · Scrum Master & Product Owner.
 
@@ -33,18 +34,29 @@
 
 ### 🚀 Proyectos destacados
 
+> Todos con CI en GitHub Actions; los que tienen demo corren en **Cloud Run** con escala a cero y despliegue sin claves (Workload Identity Federation), dentro de la capa gratuita de GCP.
+
+**🔄 Modernización de sistemas**
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**strangler-proxy**](https://github.com/facundogirardi/strangler-proxy) | Proxy para migrar sistemas legacy con el patrón **Strangler Fig**: *shadow traffic* con diff semántico de respuestas JSON, canary *sticky* por cliente, fallback automático, métricas Prometheus y un dashboard que recomienda cuándo promover cada ruta. [**Demo en vivo**](https://strangler-proxy-copognmqpa-uc.a.run.app/_strangler/) | Go · Cloud Run · Prometheus |
+| [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker |
+| [**gcp-mainframe-ingest**](https://github.com/facundogirardi/gcp-mainframe-ingest) | Pipeline serverless orientado a eventos: Cloud Storage → Eventarc → Cloud Run → BigQuery, con inserts idempotentes. Infra completa en Terraform con mínimo privilegio. | Go · Terraform · BigQuery |
+
 **🤖 Inteligencia Artificial**
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker |
+| [**mainframe-data-mcp**](https://github.com/facundogirardi/mainframe-data-mcp) | Servidor **MCP** remoto para agentes de IA: decodifica EBCDIC y COMP-3 con precisión decimal exacta, interpreta copybooks COBOL/Natural, decodifica registros, analiza JCL (linaje, lint, Mermaid) y genera structs Go. Los LLMs no son buenos haciendo esa aritmética: acá la hace código testeado. [**Demo en vivo**](https://mainframe-data-mcp-copognmqpa-uc.a.run.app) | Go · MCP · Cloud Run |
 | [**mainframe-mcp**](https://github.com/facundogirardi/mainframe-mcp) | Servidor MCP que les da a los agentes de IA herramientas para analizar JCL: estructura, linaje de datasets, lint y documentación. | Python · MCP |
 
-**☁️ Cloud (GCP)**
+**☁️ Cloud y productos full stack**
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**gcp-mainframe-ingest**](https://github.com/facundogirardi/gcp-mainframe-ingest) | Pipeline serverless orientado a eventos: Cloud Storage → Eventarc → Cloud Run → BigQuery, con inserts idempotentes. Infra completa en Terraform con mínimo privilegio y Workload Identity Federation. | Go · Terraform · BigQuery |
+| [**health-hub**](https://github.com/facundogirardi/health-hub) | Historia clínica familiar: estudios y PDFs, línea de tiempo médica, 15 métricas de salud con gráficos, importación de Google Fit (Takeout), exportación CSV/JSON, usuarios con roles, auditoría y observabilidad. Seguridad de datos sensibles: argon2id, bucket privado, IAM mínimo. | Go · TypeScript · Firestore · GCS |
+| [**equipo-licencias**](https://github.com/facundogirardi/equipo-licencias) | App interna de equipo: licencias con días hábiles y feriados de Argentina, home office y calendario. [**Demo en vivo**](https://equipo-licencias-771709309271.southamerica-east1.run.app) | Go · TypeScript · Firestore |
 | [**fullstack-app**](https://github.com/facundogirardi/fullstack-app) | App Go + React/TypeScript + PostgreSQL con despliegue en Cloud Run, Cloud SQL y Firebase Hosting. | Go · GCP · Docker |
 | [**AH**](https://github.com/facundogirardi/AH) | API FastAPI con MongoDB Replica Set en Kubernetes: alta disponibilidad, health probes y reintentos con backoff. | Python · Kubernetes |
 
