@@ -40,6 +40,7 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| [**modernization-radar**](https://github.com/facundogirardi/modernization-radar) | Analiza fuentes Natural, COBOL y JCL y arma el plan de migración: grafo de llamadas, linaje de datos entre jobs y programas, complejidad vs. acoplamiento, código muerto y **olas de migración** (qué migrar ya, qué envolver con API, qué rediseñar, qué retirar). [**Demo en vivo**](https://modernization-radar-copognmqpa-uc.a.run.app/#ejemplo) | Go · TypeScript · Cloud Run |
 | [**strangler-proxy**](https://github.com/facundogirardi/strangler-proxy) | Proxy para migrar sistemas legacy con el patrón **Strangler Fig**: *shadow traffic* con diff semántico de respuestas JSON, canary *sticky* por cliente, fallback automático, métricas Prometheus y un dashboard que recomienda cuándo promover cada ruta. [**Demo en vivo**](https://strangler-proxy-copognmqpa-uc.a.run.app/_strangler/) | Go · Cloud Run · Prometheus |
 | [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker |
 | [**gcp-mainframe-ingest**](https://github.com/facundogirardi/gcp-mainframe-ingest) | Pipeline serverless orientado a eventos: Cloud Storage → Eventarc → Cloud Run → BigQuery, con inserts idempotentes. Infra completa en Terraform con mínimo privilegio. | Go · Terraform · BigQuery |
