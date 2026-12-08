@@ -13,6 +13,9 @@
     <a href="mailto:facundogirardi@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
+    <a href="https://storage.googleapis.com/cv-facundo-2026/CV-Facundo-Girardi.pdf" target="_blank">
+      <img src="https://img.shields.io/badge/CV-PDF-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" />
+    </a>
   </p>
 </div>
 
