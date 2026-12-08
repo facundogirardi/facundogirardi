@@ -14,7 +14,7 @@
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://storage.googleapis.com/cv-facundo-2026/CV-Facundo-Girardi.pdf" target="_blank">
-      <img src="https://img.shields.io/badge/CV-PDF-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" />
+      <img src="https://img.shields.io/badge/CV-PDF-2E7D32?style=for-the-badgehttps://img.shields.io/badge/CV-PDF-2E7D32?style=for-the-badge&logo=readdotcv&logoColor=whitelogo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOHoiLz48cGF0aCBkPSJNMTQgMnY2aDYiLz48cGF0aCBkPSJNOCAxM2g4TTggMTdoNSIvPjwvc3ZnPg==" alt="CV" />
     </a>
   </p>
 </div>
