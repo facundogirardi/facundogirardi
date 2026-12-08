@@ -56,7 +56,7 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**health-hub**](https://github.com/facundogirardi/health-hub) | Historia clínica familiar: estudios y PDFs, línea de tiempo médica, 15 métricas de salud con gráficos, importación de Google Fit (Takeout), exportación CSV/JSON, usuarios con roles, auditoría y observabilidad. Seguridad de datos sensibles: argon2id, bucket privado, IAM mínimo. | Go · TypeScript · Firestore · GCS |
+| [**health-hub**](https://github.com/facundogirardi/health-hub) | Historia clínica familiar: estudios y PDFs, línea de tiempo médica, 15 métricas de salud con gráficos, importación de Google Fit (Takeout), exportación CSV/JSON, usuarios con roles, auditoría, observabilidad y **app Android** nativa. Seguridad de datos sensibles: argon2id, bucket privado, IAM mínimo. | Go · TypeScript · Kotlin · Firestore · GCS |
 | [**equipo-licencias**](https://github.com/facundogirardi/equipo-licencias) | App interna de equipo: licencias con días hábiles y feriados de Argentina, home office y calendario. [**Demo en vivo**](https://equipo-licencias-771709309271.southamerica-east1.run.app) | Go · TypeScript · Firestore |
 | [**fullstack-app**](https://github.com/facundogirardi/fullstack-app) | App Go + React/TypeScript + PostgreSQL con despliegue en Cloud Run, Cloud SQL y Firebase Hosting. | Go · GCP · Docker |
 | [**AH**](https://github.com/facundogirardi/AH) | API FastAPI con MongoDB Replica Set en Kubernetes: alta disponibilidad, health probes y reintentos con backoff. | Python · Kubernetes |
