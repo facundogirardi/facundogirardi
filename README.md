@@ -49,6 +49,8 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| [**recordlayout**](https://github.com/facundogirardi/recordlayout) | CLI que convierte diseños de registro COBOL (copybooks) y Natural (LDA/PDA, vistas) a JSON/CSV: tipo, desde/hasta, longitud, REDEFINES, OCCURS y totales. | Go · CLI |
+| [**recordlayout-web**](https://github.com/facundogirardi/recordlayout-web) | Versión web: detecta el lenguaje del programa, encuentra los diseños propios e importados (COPY / USING) y los exporta. | Go · TypeScript · Docker |
 | [**go-scraper**](https://github.com/facundogirardi/go-scraper) | Crawler concurrente configurable por YAML: rate limit por host, robots.txt, reintentos con backoff, salida JSONL/CSV. | Go · Web scraping |
 | [**mfconv**](https://github.com/facundogirardi/mfconv) | Convierte archivos binarios de mainframe (EBCDIC, COMP-3, zoned, RDW) a CSV/JSONL. Cero dependencias. | Rust · CLI |
 | [**go-para-natural**](https://github.com/facundogirardi/go-para-natural) | Curso de Go para programadores Natural/ADABAS: +150 ejercicios con tests y 6 exámenes. | Go · Testing |
