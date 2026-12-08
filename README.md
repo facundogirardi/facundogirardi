@@ -54,7 +54,7 @@
 |---|---|---|
 | [**recordlayout**](https://github.com/facundogirardi/recordlayout) | CLI que convierte diseños de registro COBOL (copybooks) y Natural (LDA/PDA, vistas) a JSON/CSV: tipo, desde/hasta, longitud, REDEFINES, OCCURS y totales. | Go · CLI |
 | [**recordlayout-web**](https://github.com/facundogirardi/recordlayout-web) | Versión web: detecta el lenguaje del programa, encuentra los diseños propios e importados (COPY / USING) y exporta los que elijas. [**Demo en vivo**](https://recordlayout-web-1002593836580.us-central1.run.app) | Go · TypeScript · Cloud Run |
-| [**go-scraper**](https://github.com/facundogirardi/go-scraper) | Crawler concurrente configurable por YAML (rate limit por host, robots.txt, reintentos), con CLI y versión web que muestra los resultados en tiempo real. | Go · TypeScript · Web scraping |
+| [**go-scraper**](https://github.com/facundogirardi/go-scraper) | Crawler concurrente configurable por YAML (rate limit por host, robots.txt, reintentos), con CLI y versión web que muestra los resultados en tiempo real. [**Demo en vivo**](https://go-scraper-web-168874281656.us-central1.run.app/#ejemplo=citas&ejecutar) | Go · TypeScript · Cloud Run |
 | [**mfconv**](https://github.com/facundogirardi/mfconv) | Convierte archivos binarios de mainframe (EBCDIC, COMP-3, zoned, RDW) a CSV/JSONL. Cero dependencias. | Rust · CLI |
 | [**go-para-natural**](https://github.com/facundogirardi/go-para-natural) | Curso de Go para programadores Natural/ADABAS: +150 ejercicios con tests y 6 exámenes. | Go · Testing |
 
