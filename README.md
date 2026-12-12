@@ -107,3 +107,9 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=facundogirardi&show_icons=true&count_private=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=facundogirardi&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=8b949e&currStreakNum=8b949e&dates=8b949e&sideLabels=8b949e" alt="GitHub Streak" />
 </div>
+
+### 🏆 Trofeos
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=facundogirardi&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trofeos de GitHub" />
+</div>
