@@ -26,7 +26,7 @@
 - 🏦 **Tech Lead en Banco de la Nación Argentina.** Antes trabajé en Prisma Medios de Pago y Groupe PSA: equipos, operación 24x7 y sistemas de misión crítica.
 - 🐹 **Go** para servicios backend, APIs REST y procesos batch de alto volumen; **Python** para automatización, APIs con FastAPI y tooling de IA; **Rust** para herramientas de alto rendimiento.
 - ☁️ **Cloud (GCP):** Cloud Run, Eventarc, BigQuery, Cloud Storage, Cloud SQL, Kubernetes e infraestructura como código con **Terraform**; CI/CD con despliegues sin claves (Workload Identity Federation).
-- 🔄 **Modernización de sistemas:** migraciones incrementales (Strangler Fig, shadow traffic, canary) de batch y online mainframe a servicios Go en la nube, sin big bang y con datos comparados en producción.
+- 🔄 **Modernización de sistemas:** migraciones incrementales (Strangler Fig, shadow traffic, canary) de batch y online mainframe a servicios Go en la nube, sin big bang, con datos comparados en producción y pruebas de regresión automáticas antes de cada pase.
 - 🤖 **IA aplicada:** LLMs (Claude), agentes y servidores **MCP** para acelerar la modernización de código legacy (Natural/ADABAS, COBOL, JCL).
 - 🎓 Licenciado en Gestión de Tecnología de la Información (UADE) · Machine Learning (Stanford) · Scrum Master & Product Owner.
 
@@ -45,6 +45,15 @@
 | [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker |
 | [**gcp-mainframe-ingest**](https://github.com/facundogirardi/gcp-mainframe-ingest) | Pipeline serverless orientado a eventos: Cloud Storage → Eventarc → Cloud Run → BigQuery, con inserts idempotentes. Infra completa en Terraform con mínimo privilegio. | Go · Terraform · BigQuery |
 
+**🧪 Calidad y operación mainframe**
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**natural-testlab**](https://github.com/facundogirardi/natural-testlab) | Pruebas de regresión para programas **Natural/Adabas**, batch y online: analiza el fuente, revisa el código, genera casos para cada validación, los ejecuta vía Zowe (con Adabas simulado), fija una **línea base** y compara campo por campo después de cada cambio. Genera documentación técnica y funcional (Word, PDF, Markdown) y muestra el impacto de un cambio en toda la aplicación. | Go · TypeScript · Zowe |
+| [**batch-regression**](https://github.com/facundogirardi/batch-regression) | `batchdiff`: compara la salida de un batch **antes y después de un cambio** o de una migración a Go, campo por campo y por clave. Lee EBCDIC, zonado y COMP-3, ignora campos volátiles y devuelve códigos de salida y JSON para CI. | Go · CLI |
+| [**batch-monitor**](https://github.com/facundogirardi/batch-monitor) | Tablero de corridas batch a partir de listados **JES2**: abends con causa probable, errores Natural/Adabas, duraciones, cumplimiento de **SLA** y detección de jobs que se están volviendo más lentos. | Go · TypeScript |
+| [**matriz-conocimiento**](https://github.com/facundogirardi/matriz-conocimiento) | Matriz de conocimiento del equipo: **bus factor** por tema, personas clave, huecos por vacaciones y licencias en los próximos 90 días y plan de capacitación con mentores. | Go · TypeScript |
+
 **🤖 Inteligencia Artificial**
 
 | Proyecto | Descripción | Stack |
@@ -57,6 +66,7 @@
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | [**health-hub**](https://github.com/facundogirardi/health-hub) | Historia clínica familiar: estudios y PDFs, línea de tiempo médica, carga rápida de controles (presión, peso, altura), línea de tiempo de evolución, 16 métricas de salud con gráficos, importación de Google Fit (Takeout), exportación CSV/JSON, usuarios con roles, auditoría, observabilidad y **app Android** nativa. Seguridad de datos sensibles: argon2id, bucket privado, IAM mínimo. [**Web**](https://health-hub-copognmqpa-uc.a.run.app) · [**App Android**](https://github.com/facundogirardi/health-hub/releases/latest/download/health-hub.apk) | Go · TypeScript · Kotlin · Firestore · GCS |
+| [**gym-tracker**](https://github.com/facundogirardi/gym-tracker) | Rutinas, registro de entrenamientos con temporizador de descanso, progreso (1RM estimado, volumen, récords) y medidas corporales, para varios usuarios. **App Android que funciona sin conexión** y sincroniza al volver la señal (last-write-wins con borrados sincronizados). [**Web**](https://gym-tracker-copognmqpa-uc.a.run.app) · [**App Android**](https://github.com/facundogirardi/gym-tracker/releases/latest/download/gym-tracker.apk) | Go · TypeScript · Kotlin · Firestore |
 | [**equipo-licencias**](https://github.com/facundogirardi/equipo-licencias) | App interna de equipo: licencias con días hábiles y feriados de Argentina, home office y calendario. [**Demo en vivo**](https://equipo-licencias-771709309271.southamerica-east1.run.app) | Go · TypeScript · Firestore |
 | [**fullstack-app**](https://github.com/facundogirardi/fullstack-app) | App Go + React/TypeScript + PostgreSQL con despliegue en Cloud Run, Cloud SQL y Firebase Hosting. | Go · GCP · Docker |
 | [**AH**](https://github.com/facundogirardi/AH) | API FastAPI con MongoDB Replica Set en Kubernetes: alta disponibilidad, health probes y reintentos con backoff. | Python · Kubernetes |
@@ -76,7 +86,7 @@
 ### 🛠️ Stack
 
 **Lenguajes**  
-<img src="https://skillicons.dev/icons?i=go,py,rust,java,ts,bash" alt="Lenguajes" />
+<img src="https://skillicons.dev/icons?i=go,py,rust,java,ts,kotlin,bash" alt="Lenguajes" />
 
 **Cloud, contenedores y DevOps**  
 <img src="https://skillicons.dev/icons?i=gcp,aws,terraform,docker,kubernetes,githubactions,linux" alt="Cloud y DevOps" />
@@ -87,8 +97,8 @@
 ![LLM Agents](https://img.shields.io/badge/Agentes_LLM-111827?style=for-the-badge)
 ![scikit-learn](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Backend y datos**  
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mongodb,redis" alt="Backend y datos" />  
+**Backend, frontend y datos**  
+<img src="https://skillicons.dev/icons?i=react,fastapi,flask,postgres,mongodb,redis,firebase" alt="Backend y datos" />  
 ![Cloud SQL](https://img.shields.io/badge/Cloud_SQL-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
