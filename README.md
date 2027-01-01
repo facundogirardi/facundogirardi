@@ -44,6 +44,9 @@
 | [**strangler-proxy**](https://github.com/facundogirardi/strangler-proxy) | Proxy para migrar sistemas legacy con el patrón **Strangler Fig**: *shadow traffic* con diff semántico de respuestas JSON, canary *sticky* por cliente, fallback automático, métricas Prometheus y un dashboard que recomienda cuándo promover cada ruta. [**Demo en vivo**](https://strangler-proxy-copognmqpa-uc.a.run.app/_strangler/) | Go · Cloud Run · Prometheus |
 | [**legacy2go-ai**](https://github.com/facundogirardi/legacy2go-ai) | Traduce Natural, COBOL y JCL a Go idiomático usando Claude. CLI + API HTTP, validación con `go/format`, despliegue en Cloud Run. | Go · LLM · Docker |
 | [**gcp-mainframe-ingest**](https://github.com/facundogirardi/gcp-mainframe-ingest) | Pipeline serverless orientado a eventos: Cloud Storage → Eventarc → Cloud Run → BigQuery, con inserts idempotentes. Infra completa en Terraform con mínimo privilegio. | Go · Terraform · BigQuery |
+| [**batch-reconcile**](https://github.com/facundogirardi/batch-reconcile) | Reconciliación *dual-run* batch (legacy vs. Go): claves, totales de control en centavos exactos (`int64`), SHA-256, tolerancias y `/metrics` Prometheus. | Go · CLI · Prometheus |
+| [**mf-finops-sim**](https://github.com/facundogirardi/mf-finops-sim) | Simulador FinOps MSU/MIPS vs. GCP por ola de migración, ahorro anual estimado y mes de *break-even*. | Go · FinOps · CLI |
+| [**cdc-outbox-lab**](https://github.com/facundogirardi/cdc-outbox-lab) | Laboratorio del patrón *Transactional Outbox* + consumidor idempotente, deduplicación, Dead Letter Queue (DLQ), replay y `trace_id`. | Go · Event-Driven |
 
 **🧪 Calidad y operación mainframe**
 
@@ -61,6 +64,7 @@
 |---|---|---|
 | [**mainframe-data-mcp**](https://github.com/facundogirardi/mainframe-data-mcp) | Servidor **MCP** remoto para agentes de IA: decodifica EBCDIC y COMP-3 con precisión decimal exacta, interpreta copybooks COBOL/Natural, decodifica registros, analiza JCL (linaje, lint, Mermaid) y genera structs Go. Los LLMs no son buenos haciendo esa aritmética: acá la hace código testeado. [**Demo en vivo**](https://mainframe-data-mcp-copognmqpa-uc.a.run.app) | Go · MCP · Cloud Run |
 | [**mainframe-mcp**](https://github.com/facundogirardi/mainframe-mcp) | Servidor MCP que les da a los agentes de IA herramientas para analizar JCL: estructura, linaje de datasets, lint y documentación. | Python · MCP |
+| [**legacy2go-evals**](https://github.com/facundogirardi/legacy2go-evals) | Harness determinístico de **LLM Evals** para migración legacy → Go: compilación, tests golden, exactitud campo por campo, costo y latencia (con y sin MCP). | Go · Evals · CLI |
 
 **☁️ Cloud y productos full stack**
 
@@ -71,6 +75,9 @@
 | [**equipo-licencias**](https://github.com/facundogirardi/equipo-licencias) | App interna de equipo: licencias con días hábiles y feriados de Argentina, exportación **CSV**, días fijos y modalidad con fecha de vigencia, rangos de excepciones con motivo y auditoría, seguimiento **"Deben días"**, alertas de presencialidad y de **cupo de la oficina** con **configuración recomendada**, y calendario semanal/mensual. **App Android**. [**Web**](https://equipo-licencias-771709309271.southamerica-east1.run.app) · [**App Android**](https://github.com/facundogirardi/equipo-licencias/releases/latest/download/equipo-licencias.apk) | Go · TypeScript · Kotlin · Firestore |
 | [**fullstack-app**](https://github.com/facundogirardi/fullstack-app) | App Go + React/TypeScript + PostgreSQL con despliegue en Cloud Run, Cloud SQL y Firebase Hosting. | Go · GCP · Docker |
 | [**AH**](https://github.com/facundogirardi/AH) | API FastAPI con MongoDB Replica Set en Kubernetes: alta disponibilidad, health probes y reintentos con backoff. | Python · Kubernetes |
+| [**otel-banking-sandbox**](https://github.com/facundogirardi/otel-banking-sandbox) | Sandbox de observabilidad y SRE: logs JSON (`slog`), `/metrics`, `/slo` (error budget en vivo), inyección de fallas y stack Prometheus + Grafana. | Go · SRE · Docker |
+| [**finanzas-ar**](https://github.com/facundogirardi/finanzas-ar) | API en Go para finanzas personales en Argentina: gastos ARS/USD en centavos exactos (`int64`), cuotas, resumen mensual y exportación CSV. | Go · API REST |
+| [**go-app-template**](https://github.com/facundogirardi/go-app-template) | Template reutilizable en Go: `slog` JSON, `/healthz`, *graceful shutdown*, `Dockerfile` distroless y CI en GitHub Actions. | Go · Docker · CI |
 
 **🛠️ Herramientas y datos**
 
@@ -80,6 +87,7 @@
 | [**recordlayout-web**](https://github.com/facundogirardi/recordlayout-web) | Versión web: detecta el lenguaje del programa, encuentra los diseños propios e importados (COPY / USING) y exporta los que elijas. [**Demo en vivo**](https://recordlayout-web-copognmqpa-uc.a.run.app) | Go · TypeScript · Cloud Run |
 | [**go-scraper**](https://github.com/facundogirardi/go-scraper) | Crawler concurrente configurable por YAML (rate limit por host, robots.txt, reintentos), con CLI y versión web que muestra los resultados en tiempo real. [**Demo en vivo**](https://go-scraper-web-copognmqpa-uc.a.run.app/#ejemplo=citas&ejecutar) | Go · TypeScript · Cloud Run |
 | [**mfconv**](https://github.com/facundogirardi/mfconv) | Convierte archivos binarios de mainframe (EBCDIC, COMP-3, zoned, RDW) a CSV/JSONL. Cero dependencias. | Rust · CLI |
+| [**mfconv-wasm**](https://github.com/facundogirardi/mfconv-wasm) | Decodificador COMP-3/EBCDIC en WebAssembly + UI HTML 100% client-side (ningún byte sale del navegador). | Rust · WASM · HTML |
 | [**go-para-natural**](https://github.com/facundogirardi/go-para-natural) | Curso de Go para programadores Natural/ADABAS: +150 ejercicios con tests y 6 exámenes. | Go · Testing |
 
 ---
